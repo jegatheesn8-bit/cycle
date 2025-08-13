@@ -1,0 +1,91 @@
+.sign {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .logo {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .logo h1 {
+    font-size: 1.8rem;
+    color: var(--secondary);
+    margin: 0;
+  }
+
+  .logo p {
+    color: var(--primary);
+    margin: 0.3rem 0 1.2rem;
+  }
+
+  .form-group {
+    margin-bottom: 1.2rem;
+  }
+
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+    color: var(--secondary);
+  }
+
+  input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+  }
+
+  input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 5px rgba(42,157,143,0.5);
+  }
+
+  .btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .btn:hover {
+    background: #21867a;
+  }
+
+  .links {
+    text-align: center;
+    margin-top: 1rem;
+  }
+
+  .links a {
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 0.9rem;
+  }
+
+  .links a:hover {
+    text-decoration: underline;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 480px) {
+    .container {
+      padding: 1.5rem;
+    }
+    .logo h1 {
+      font-size: 1.5rem;
+    }
+  }
